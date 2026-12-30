@@ -1,5 +1,7 @@
 A closebot ai appointment setter is a text-based AI agent that answers inbound leads, qualifies them, handles objections, follows up, and books appointments inside your CRM. CloseBot itself starts free with **100 AI replies per month**. For a company using it on its own pipeline, the practical starting point is Business, currently reported at **$97 per month** or $970 upfront for a year. Agencies reselling AI setters to clients should look at Agency instead, but its published pricing has conflicting figures that you need to confirm before paying.
 
+<img width="2865" height="1678" alt="image" src="https://github.com/user-attachments/assets/2aae682b-3d10-40c7-b17c-522b3035a121" />
+
 The important catch is that the monthly fee is not the whole cost. CloseBot V2 documentation says you supply your own API keys for model providers such as OpenAI and Anthropic, so AI usage is billed separately from CloseBot.
 
 > **Quick pick:** Choose Business if you want AI setters for your own sales pipeline and can stay within the plan’s reply allowance. Choose Agency only if you need a white-label client portal and rebilling. You can [👉 start free and check CloseBot’s current plan options](https://closebot.com/?fpr=li87), but verify the message rate and renewal terms on the checkout screen before entering payment details.
